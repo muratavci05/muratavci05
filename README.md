@@ -44,7 +44,6 @@ A professional German learning platform with generated exercises and validation 
 
 <a>Open BerufDeutsch</a>
 
-
 ### PetSense
 
 A pet-care product exploring browser-based vision analysis. The basic photo-analysis step is designed to run on the device for that workflow.
