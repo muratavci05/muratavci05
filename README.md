@@ -38,6 +38,18 @@ A free German sentence-level CEFR estimation tool for A1–C2.
 
 <a href="https://lingubase.netlify.app">Open LinguBase</a>
 
+### DriveSignal
+
+Driver monitoring desk prototype with Presage SmartSpectra: personal eye calibration, explainable alerts, a 20-second live drive test and a simulated roadside stop.
+
+<a href="https://github.com/muratavci05/drivesignal">View DriveSignal</a>
+
+### Voice Agent Replay
+
+Replay synthetic voice-agent calls and compare what the caller heard with what PostgreSQL committed.
+
+<a href="https://github.com/muratavci05/voice-agent-replay">View Voice Agent Replay</a>
+
 ### BerufDeutsch
 
 A professional German learning platform with generated exercises and validation workflows designed to check model output before it reaches learners.
@@ -58,6 +70,17 @@ A pet-care product exploring browser-based vision analysis. The basic photo-anal
 - Keep model predictions, expert feedback, training data, and deployment decisions separate.
 - Build interfaces that make AI results understandable to users.
 
+## AI models & tools
+
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-Codex-111827?style=for-the-badge" alt="OpenAI Codex">
+  <img src="https://img.shields.io/badge/Anthropic-Claude-d97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic Claude">
+  <img src="https://img.shields.io/badge/Google-Gemini-4285f4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini">
+  <img src="https://img.shields.io/badge/Mistral-AI-fa520f?style=for-the-badge&logo=mistralai&logoColor=white" alt="Mistral AI">
+</p>
+
+I build with Codex and Claude as development tools and work with Gemini and Mistral AI models. I write Python with AI assistance.
+
 ## Technology stack
 
 <p>
@@ -65,6 +88,7 @@ A pet-care product exploring browser-based vision analysis. The basic photo-anal
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="44" height="44"></a>
   <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="44" height="44"></a>
   <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="44" height="44"></a>
+  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="44" height="44"></a>
   <a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="44" height="44"></a>
   <a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express" width="44" height="44"></a>
   <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="44" height="44"></a>
@@ -75,7 +99,7 @@ A pet-care product exploring browser-based vision analysis. The basic photo-anal
   <a href="https://jestjs.io/"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="Jest" width="44" height="44"></a>
 </p>
 
-**Core:** TypeScript · React · Node.js · Express · REST APIs · PostgreSQL · Supabase · Docker · Google Cloud · Netlify · Git · Jest · React Testing Library
+**Core:** TypeScript · Python (AI-assisted) · React · Node.js · Express · REST APIs · PostgreSQL · Supabase · Docker · Google Cloud · Netlify · Git · Jest · React Testing Library
 
 ## GitHub activity
 
