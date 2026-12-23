@@ -6,7 +6,6 @@
 
 I build reliable AI-powered products where software engineering, language analysis, data, and evaluation work together.
 
-<a href="https://lingubase.netlify.app"><img src="https://img.shields.io/badge/Live-LinguBase-0f766e?style=for-the-badge" alt="LinguBase live application"></a>
 <a href="https://www.linkedin.com/in/muratavci05/"><img src="https://img.shields.io/badge/LinkedIn-Murat%20Avci-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 <a href="mailto:js.muratavci@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Murat Avci"></a>
 
@@ -24,19 +23,17 @@ My current focus is German-language NLP, CEFR analysis, human-in-the-loop review
 
 ## Selected work
 
-### LinguBase
+### Beruf·Pro
 
-A free German sentence-level CEFR estimation tool for A1–C2.
+Professional-language writing practice for nursing education: learners write on real tasks, Beruf·Pro analyzes the text, and the teacher decides on the feedback.
 
-- Analyzes German sentences and returns a CEFR level estimate with supporting signals.
-- Supports single-sentence and batch analysis.
-- Separates inference, human review, dataset preparation, and model release decisions.
-- Includes teacher correction proposals and admin approval workflows.
-- Uses evaluation sets and regression tests to investigate changes in engine behavior.
+<a href="https://www.berufpro.de">Open Beruf·Pro</a>
 
-**Stack:** React, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL, Supabase, Docker, Google Cloud Run, Netlify, Jest.
+### Blockkrieg
 
-<a href="https://lingubase.netlify.app">Open LinguBase</a>
+A free 3D block shooter that runs in the browser on phone, tablet and PC, with 19 maps and no install.
+
+<a href="https://www.blockkrieg.app">Play Blockkrieg</a>
 
 ### DriveSignal
 
@@ -126,7 +123,7 @@ I'm open to AI Engineer and Software Developer opportunities in Germany.
 
 ### Building AI systems that can be tested, understood, and improved.
 
-<a href="https://lingubase.netlify.app">Explore LinguBase</a> · <a href="https://www.linkedin.com/in/muratavci05/">Connect on LinkedIn</a> · <a href="mailto:js.muratavci@gmail.com">Send an email</a>
+<a href="https://www.linkedin.com/in/muratavci05/">Connect on LinkedIn</a> · <a href="mailto:js.muratavci@gmail.com">Send an email</a>
 
 </div>
 
