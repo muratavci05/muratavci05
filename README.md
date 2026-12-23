@@ -1,6 +1,6 @@
 # Murat Avci
 
-**AI Engineer · Frankfurt, Germany**
+**AI Engineer · Frankenberg, Germany**
 
 I build AI products that can be tested, measured and trusted: the application, the API, the data flow, and the evaluation that shows whether a model feature actually helps.
 
